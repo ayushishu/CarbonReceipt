@@ -4,6 +4,9 @@
 
 A comprehensive supply chain carbon emissions tracking platform built for the Hedera Hello Future: Origins Hackathon 2025. CarbonReceipt transforms sustainability claims into cryptographic proof by recording every production and transport step on Hedera's enterprise blockchain, computing batch-level CO2 emissions, and issuing verifiable NFT certificates when sustainability targets are met.
 
+Demo:-
+https://www.loom.com/share/441d1e6ddfa244bfb742ec756f50e96a?sid=5a70a66a-2184-4774-a407-4a824adeaa0a
+
 ## Problem Statement
 
 Modern supply chains face critical challenges in carbon accountability:
