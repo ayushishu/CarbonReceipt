@@ -31,18 +31,53 @@ app.use((req, res, next) => {
 
 // Middleware
 app.use(helmet());
-app.use(cors({
-    origin: [
-        'http://localhost:4200', 
-        'http://127.0.0.1:4200',
-        'http://localhost:5173',
-        'http://localhost:5174',
-        'http://127.0.0.1:5173',
-        'http://127.0.0.1:5174',
-        '*',
-    ],
-    credentials: true
-}));
+// Middleware
+app.use(helmet());
+
+// CORS configuration for Railway deployment
+const corsOptions = {
+    origin: function (origin, callback) {
+        // Allow requests with no origin (mobile apps, postman, etc.)
+        if (!origin) return callback(null, true);
+        
+        const allowedOrigins = [
+            'http://localhost:4200', 
+            'http://127.0.0.1:4200',
+            'http://localhost:5173',
+            'http://localhost:5174',
+            'http://127.0.0.1:5173',
+            'http://127.0.0.1:5174',
+            // Railway frontend URLs (update with your actual Railway frontend URL)
+            'https://carbonreceipt-frontend-production.up.railway.app',
+            // Allow any Railway subdomain for flexibility
+            /^https:\/\/.*\.up\.railway\.app$/,
+            // Allow any localhost for development
+            /^http:\/\/localhost:\d+$/,
+            /^http:\/\/127\.0\.0\.1:\d+$/
+        ];
+        
+        const isAllowed = allowedOrigins.some(allowed => {
+            if (typeof allowed === 'string') {
+                return allowed === origin;
+            } else if (allowed instanceof RegExp) {
+                return allowed.test(origin);
+            }
+            return false;
+        });
+        
+        if (isAllowed) {
+            callback(null, true);
+        } else {
+            console.log('CORS blocked origin:', origin);
+            callback(new Error('Not allowed by CORS'));
+        }
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With']
+};
+
+app.use(cors(corsOptions));
 app.use(morgan('dev')); // Changed to dev format for cleaner logs
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true }));
