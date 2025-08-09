@@ -1,0 +1,347 @@
+{
+  "452345": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "452345",
+        "actor": "gdfgdfg",
+        "metrics": {
+          "co2Emissions": 34535,
+          "energyConsumption": 4545,
+          "materialsUsed": [
+            "dfgdfg"
+          ]
+        },
+        "timestamp": "2025-08-09T00:40:20.543Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754700016.661873927",
+        "hederaSequenceNumber": "8"
+      }
+    ],
+    "totalCo2": 34535,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "DEMO-001": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "DEMO-001",
+        "actor": "Demo Factory",
+        "metrics": {
+          "co2Emissions": 150.3,
+          "energyConsumption": 600,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton"
+          ],
+          "notes": "Demo batch from integration test"
+        },
+        "timestamp": "2025-08-09T01:59:34.213Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754704770.581053754",
+        "hederaSequenceNumber": "9"
+      }
+    ],
+    "totalCo2": 150.3,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "BATCH-1754704922790": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754704922790",
+        "actor": "Demo Factory",
+        "metrics": {
+          "co2Emissions": 120.5,
+          "energyConsumption": 500,
+          "materialsUsed": [
+            "Recycled steel",
+            "Organic cotton"
+          ],
+          "notes": "Demo batch created from the landing page"
+        },
+        "timestamp": "2025-08-09T02:02:04.005Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754704920.484856850",
+        "hederaSequenceNumber": "10"
+      }
+    ],
+    "totalCo2": 120.5,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "BATCH-1754705146292": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754705146292",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T02:05:52.016Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754705146.140642398",
+        "hederaSequenceNumber": "11"
+      },
+      {
+        "type": "transport",
+        "batchId": "BATCH-1754705146292",
+        "actor": "EcoLogistics Transport",
+        "transportDetails": {
+          "distanceKm": 350,
+          "mode": "electric truck"
+        },
+        "co2Emissions": 28.5,
+        "timestamp": "2025-08-09T02:06:03.891Z",
+        "stage": "transport",
+        "hederaTransactionId": "0.0.6512514@1754705156.382421260",
+        "hederaSequenceNumber": "12"
+      },
+      {
+        "type": "retail",
+        "batchId": "BATCH-1754705146292",
+        "actor": "GreenMart Retail Hub",
+        "retailDetails": {
+          "store": "Flagship Store Downtown"
+        },
+        "co2Emissions": 12.3,
+        "timestamp": "2025-08-09T02:06:14.153Z",
+        "stage": "retail",
+        "hederaTransactionId": "0.0.6512514@1754705167.842550715",
+        "hederaSequenceNumber": "13"
+      }
+    ],
+    "totalCo2": 186.5,
+    "nftMinted": true,
+    "nftData": {
+      "tokenId": "0.0.6535202",
+      "serialNumber": "1",
+      "ipfsUri": "ipfs://QmQc1ZKqgaX9YRxoHRZuv14rfPrCN5CzAGuUCnvo4TZNCq",
+      "gatewayUrl": "https://gateway.pinata.cloud/ipfs/QmQc1ZKqgaX9YRxoHRZuv14rfPrCN5CzAGuUCnvo4TZNCq",
+      "transactionId": "0.0.6512514@1754705178.649175763",
+      "mintedAt": "2025-08-09T02:06:27.574Z"
+    }
+  },
+  "BATCH-1754705444089": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754705444089",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T02:10:46.097Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754705441.378788676",
+        "hederaSequenceNumber": "14"
+      },
+      {
+        "type": "transport",
+        "batchId": "BATCH-1754705444089",
+        "actor": "EcoLogistics Transport",
+        "transportDetails": {
+          "distanceKm": 350,
+          "mode": "electric truck"
+        },
+        "co2Emissions": 28.5,
+        "timestamp": "2025-08-09T02:11:06.285Z",
+        "stage": "transport",
+        "hederaTransactionId": "0.0.6512514@1754705462.202400880",
+        "hederaSequenceNumber": "15"
+      }
+    ],
+    "totalCo2": 174.2,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "BATCH-1754705551146": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754705551146",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T02:12:34.670Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754705551.104578134",
+        "hederaSequenceNumber": "16"
+      }
+    ],
+    "totalCo2": 145.7,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "BATCH-1754706948282": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754706948282",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T02:35:49.766Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754706942.654102981",
+        "hederaSequenceNumber": "17"
+      },
+      {
+        "type": "transport",
+        "batchId": "BATCH-1754706948282",
+        "actor": "EcoLogistics Transport",
+        "transportDetails": {
+          "distanceKm": 350,
+          "mode": "electric truck"
+        },
+        "co2Emissions": 28.5,
+        "timestamp": "2025-08-09T02:35:53.510Z",
+        "stage": "transport",
+        "hederaTransactionId": "0.0.6512514@1754706945.795450693",
+        "hederaSequenceNumber": "18"
+      },
+      {
+        "type": "retail",
+        "batchId": "BATCH-1754706948282",
+        "actor": "GreenMart Retail Hub",
+        "retailDetails": {
+          "store": "Flagship Store Downtown"
+        },
+        "co2Emissions": 12.3,
+        "timestamp": "2025-08-09T02:35:57.461Z",
+        "stage": "retail",
+        "hederaTransactionId": "0.0.6512514@1754706952.471442453",
+        "hederaSequenceNumber": "19"
+      }
+    ],
+    "totalCo2": 186.5,
+    "nftMinted": true,
+    "nftData": {
+      "tokenId": "0.0.6535314",
+      "serialNumber": "1",
+      "ipfsUri": "ipfs://QmYiJN4hkmN5DgahiQFxdSJSayoy6tQxk24ntm4e7J1Lf3",
+      "gatewayUrl": "https://gateway.pinata.cloud/ipfs/QmYiJN4hkmN5DgahiQFxdSJSayoy6tQxk24ntm4e7J1Lf3",
+      "transactionId": "0.0.6512514@1754706959.788014122",
+      "mintedAt": "2025-08-09T02:36:07.845Z"
+    }
+  },
+  "BATCH-1754709174976": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754709174976",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T03:12:56.252Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754709172.610442692",
+        "hederaSequenceNumber": "24"
+      }
+    ],
+    "totalCo2": 145.7,
+    "nftMinted": false,
+    "nftData": null
+  },
+  "BATCH-1754709746808": {
+    "stages": [
+      {
+        "type": "manufacturing",
+        "batchId": "BATCH-1754709746808",
+        "actor": "GreenTech Manufacturing Co.",
+        "metrics": {
+          "co2Emissions": 145.7,
+          "energyConsumption": 580,
+          "materialsUsed": [
+            "Recycled aluminum",
+            "Organic cotton",
+            "Sustainable plastics"
+          ],
+          "notes": "Low-carbon manufacturing process with renewable energy"
+        },
+        "timestamp": "2025-08-09T03:22:27.696Z",
+        "stage": "manufacturing",
+        "hederaTransactionId": "0.0.6512514@1754709741.984335121",
+        "hederaSequenceNumber": "25"
+      },
+      {
+        "type": "transport",
+        "batchId": "BATCH-1754709746808",
+        "actor": "EcoLogistics Transport",
+        "transportDetails": {
+          "distanceKm": 350,
+          "mode": "electric truck"
+        },
+        "co2Emissions": 28.5,
+        "timestamp": "2025-08-09T03:22:33.015Z",
+        "stage": "transport",
+        "hederaTransactionId": "0.0.6512514@1754709745.309537201",
+        "hederaSequenceNumber": "26"
+      },
+      {
+        "type": "retail",
+        "batchId": "BATCH-1754709746808",
+        "actor": "GreenMart Retail Hub",
+        "retailDetails": {
+          "store": "Flagship Store Downtown"
+        },
+        "co2Emissions": 12.3,
+        "timestamp": "2025-08-09T03:22:36.718Z",
+        "stage": "retail",
+        "hederaTransactionId": "0.0.6512514@1754709751.139597372",
+        "hederaSequenceNumber": "27"
+      }
+    ],
+    "totalCo2": 186.5,
+    "nftMinted": true,
+    "nftData": {
+      "tokenId": "0.0.6535483",
+      "serialNumber": "1",
+      "ipfsUri": "ipfs://QmQuMSqCCQX4F58V1PgwXHem7wep24FYw7Ut68xYKkG6tL",
+      "gatewayUrl": "https://gateway.pinata.cloud/ipfs/QmQuMSqCCQX4F58V1PgwXHem7wep24FYw7Ut68xYKkG6tL",
+      "transactionId": "0.0.6512514@1754709758.657870697",
+      "mintedAt": "2025-08-09T03:22:49.133Z"
+    }
+  }
+}
