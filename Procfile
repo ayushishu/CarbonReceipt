@@ -1,1 +1,1 @@
-web: npm run railway:start
+web: npm run railway:build && npm run railway:start

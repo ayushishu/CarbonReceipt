@@ -17,7 +17,7 @@
     "start": "concurrently \"npm run backend\" \"npm run frontend\"",
     "dev:full": "concurrently \"npm run backend\" \"npm run frontend\"",
     "railway:build": "vite build",
-    "railway:start": "npm run build && vite preview --port $PORT --host 0.0.0.0"
+    "railway:start": "node serve.js"
   },
   "dependencies": {
     "@angular/animations": "^20.1.6",
@@ -28,11 +28,13 @@
     "@angular/platform-browser-dynamic": "^20.1.6",
     "@angular/router": "^20.1.6",
     "chart.js": "^4.5.0",
+    "express": "^4.18.2",
     "lucide-react": "^0.344.0",
     "ng2-charts": "^8.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "rxjs": "^7.8.2",
+    "serve": "^14.2.1",
     "tslib": "^2.8.1",
     "zone.js": "^0.15.1"
   },
